@@ -8,7 +8,7 @@
    PICTURE: 일자별 매출 막대 + 가입자 선 + 판매 구간 + 발송 표시
    COLOUR and TYPE: #FCFCFD 바탕, #2F6BE8 강조, Pretendard/Noto Sans KR
    LAYOUT: 한 컬럼 1080px, 섹션마다 결론 제목 → 카드/표 → 요약 */
-:root{color-scheme:light;scroll-padding-top:20px;--bg:#FCFCFD;--ink:#1B1D22;--sub:#5D6270;--mute:#6B7080;--card:#F4F5F8;--line:#E2E4E9;--blue:#2F6BE8;--blue2:#9DB9F3;--tk:#EEF3FE;--tkink:#1E3F8A;--red:#D9443A;--green:#1F8A5B}
+:root{color-scheme:light;scroll-padding-top:76px;--bg:#FCFCFD;--ink:#1B1D22;--sub:#5D6270;--mute:#6B7080;--card:#F4F5F8;--line:#E2E4E9;--blue:#2F6BE8;--blue2:#9DB9F3;--tk:#EEF3FE;--tkink:#1E3F8A;--red:#D9443A;--green:#1F8A5B}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Pretendard','Noto Sans KR',-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:anywhere}
 .wrap{max-width:1080px;margin:0 auto;padding:56px max(4vw,16px) 80px}
@@ -52,7 +52,7 @@ tr.peak td{background:#F7F9FF}
 .bar{height:8px;background:#E2E4E9;border-radius:4px;overflow:hidden;margin-top:4px}.bar>i{display:block;height:100%;background:var(--blue)}
 .list{margin:0;padding-left:20px}.list li{margin:6px 0}
 .pending{border:1.5px dashed #C9CEDA;background:#fff;border-radius:14px;padding:16px 20px;color:var(--sub);font-size:14.5px;margin-bottom:16px}
-.nav{display:flex;gap:8px;margin-top:28px;padding-bottom:4px}.nav a{flex:none;font-size:14px;font-weight:600;color:var(--sub);text-decoration:none;background:var(--card);padding:8px 14px;border-radius:999px}.nav a:hover{color:var(--blue)}
+.nav{display:flex;gap:8px;margin-top:28px;padding-block:10px;position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);box-shadow:0 1px 0 var(--line)}.nav a{flex:none;font-size:14px;font-weight:600;color:var(--sub);text-decoration:none;background:var(--card);padding:8px 14px;border-radius:999px}.nav a:hover{color:var(--blue)}
 th.sort{cursor:pointer}th.sort:hover{color:var(--blue)}
 .seg{display:flex;height:22px;border-radius:6px;overflow:hidden;margin:4px 0 12px}.seg i{display:block;height:100%}
 .hb{flex:1;background:#C9CEDA;border-radius:3px 3px 0 0;min-height:1px}
